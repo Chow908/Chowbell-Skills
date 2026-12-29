@@ -1,0 +1,8 @@
+{
+  "root": "~/work",
+  "notes": "notes",
+  "projects": {
+    "website": ["website", "notes/Website"],
+    "workspace": ["CLAUDE.md", ".claude/skills"]
+  }
+}
