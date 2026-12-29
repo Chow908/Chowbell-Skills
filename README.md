@@ -1,6 +1,16 @@
-# Chowbell Games skills
+# Chowbell Games: AI and tools
 
 Skills, prompts and workflows for making games with AI agents. Also at [chowbellgames.com/setup](https://chowbellgames.com/setup/).
+
+## What is here
+
+| Section | Folder | Website |
+|---|---|---|
+| Studio skills | [skills/](skills) | [setup](https://chowbellgames.com/setup/) |
+| Studio kit | [studio-kit/](studio-kit), [workflows/](workflows) | [studio kit](https://chowbellgames.com/studio-kit.html) |
+| ComfyUI workflows | [comfyui/](comfyui) | [ComfyUI](https://chowbellgames.com/comfyui-workflows.html) |
+| Family Tree Kit | [family-tree-kit/](family-tree-kit) | [family tree](https://chowbellgames.com/family-tree-kit.html) |
+| BusinessOps | [business/](business) and [Business-Kits](https://github.com/Chow908/Business-Kits) | [BusinessOps](https://businessops.chowbellgames.com) |
 
 ## Start here
 

@@ -1,0 +1,1204 @@
+{
+ "version": "1.7.0",
+ "skills": {
+  "access-request-handler": {
+   "title": "Access request handler",
+   "dept": "it",
+   "plugin": "business-it",
+   "brief": "what this person should have, and what is extra",
+   "good": "IT leads and office managers who handle access requests ad hoc by email or chat",
+   "try": "Try the access request handler using only what I paste below. Show me the standard, extra and remove lists, what is missing, and who must approve. Save nothing.\n[say \"use a sample\": invent a short fictional example with made-up names and numbers; do not paste real records]",
+   "more": "Check access requests against the role file and prepare the exact changes for approval. Use when joiner, mover and leaver requests are handled ad hoc. Not for resetting passwords or granting access itself; a person makes the change.",
+   "zip": "/packs/skills/access-request-handler.zip",
+   "text": "/packs/try/access-request-handler.txt",
+   "phase": 1,
+   "needsFilter": true,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-it/skills/access-request-handler",
+   "draftText": "/packs/draft/access-request-handler.txt",
+   "draftZip": "/packs/draft/access-request-handler.zip"
+  },
+  "account-research": {
+   "title": "Account research",
+   "dept": "sales",
+   "plugin": "business-sales",
+   "brief": "a sourced one-page look at a company before first contact",
+   "good": "reps about to reach a company they do not know yet",
+   "try": "Try the account research using only what I paste below. Show me one brief with sources and what you could not find. Look nothing up, send and save nothing.\n[paste the company name, its website text or a news item, and a line on what we sell, or say \"use a sample\"]",
+   "more": "Research one company you don't know well yet, before first contact: what they do, who matters, recent news and how we might help, with a source for every fact. Use for \"research [company]\" or \"who should I talk to at [company]\". Not for getting ready for a call or customer review (use call-prep) or comparing a market (use research-brief).",
+   "zip": "/packs/skills/account-research.zip",
+   "text": "/packs/try/account-research.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-sales/skills/account-research",
+   "draftText": "/packs/draft/account-research.txt",
+   "draftZip": "/packs/draft/account-research.zip"
+  },
+  "ask-the-company": {
+   "title": "Ask the company",
+   "dept": "shared",
+   "plugin": "business-core",
+   "brief": "an answer from approved sources, or the right person to ask",
+   "good": "staff questions that someone currently answers by hand, and customer-support answers drawn from approved replies",
+   "try": "Try ask-the-company using only what I paste below. Answer my question from the pasted approved text with file, section and review date, or say what cannot be confirmed and who owns it. Save nothing, send nothing.\n[paste your question and the approved policy text, or say \"use a sample\"]",
+   "more": "Answer a policy, support or helpdesk question from approved sources. Cite the file or route an unanswered question. Not for granting exceptions.",
+   "zip": "/packs/skills/ask-the-company.zip",
+   "text": "/packs/try/ask-the-company.txt",
+   "phase": 3,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-core/skills/ask-the-company",
+   "draftText": "/packs/draft/ask-the-company.txt",
+   "draftZip": "/packs/draft/ask-the-company.zip"
+  },
+  "budget-variance-summary": {
+   "title": "Budget variance summary",
+   "dept": "finance",
+   "plugin": "business-finance",
+   "brief": "what is over, what is under, and only the causes you gave",
+   "good": "owners and finance leads who need a plain-language variance note",
+   "try": "Try budget-variance-summary using only what I paste below. Give me a plain-language variance note, largest movers first, with causes only from my notes. Save nothing.\n[say \"use a sample\": invent a short fictional example with made-up names and numbers; do not paste real records]",
+   "more": "Draft a budget variance summary from the figures the person supplies. Use when actuals versus plan need a plain-language note. Does not change the budget file. Not for building or changing a budget.",
+   "zip": "/packs/skills/budget-variance-summary.zip",
+   "text": "/packs/try/budget-variance-summary.txt",
+   "phase": 1,
+   "needsFilter": true,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-finance/skills/budget-variance-summary",
+   "draftText": "/packs/draft/budget-variance-summary.txt",
+   "draftZip": "/packs/draft/budget-variance-summary.zip"
+  },
+  "business-case-builder": {
+   "title": "Business case builder",
+   "dept": "finance",
+   "plugin": "business-finance",
+   "brief": "justify a spend on one to three pages",
+   "good": "owners and managers who need to put a spend in front of whoever decides",
+   "try": "Try the business case builder using only what I paste below. Show me the options table with arithmetic, the top three risks and the ask. Approve nothing, buy nothing, save nothing.\n[paste the decision in one sentence and who decides, the costs and benefits with where each came from, and the options, or say \"use a sample\"]",
+   "more": "Draft a business case for a spend or project: the decision, costs and benefits, options, ROI and payback, risks, and a recommendation. Figures come from the person. Not for approving spend, or when there are no figures to work from.",
+   "zip": "/packs/skills/business-case-builder.zip",
+   "text": "/packs/try/business-case-builder.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-finance/skills/business-case-builder",
+   "draftText": "/packs/draft/business-case-builder.txt",
+   "draftZip": "/packs/draft/business-case-builder.zip"
+  },
+  "call-prep": {
+   "title": "Call prep",
+   "dept": "sales",
+   "plugin": "business-sales",
+   "brief": "a one-page brief before a customer call",
+   "good": "reps and account managers with back-to-back customer calls",
+   "try": "Try the call prep using only what I paste below. Show me one brief, what is missing, and one adjustment. Send and save nothing.\n[paste the account, attendees, last notes and any open deal details, or say \"use a sample\"]",
+   "more": "One-page brief for an upcoming customer call: who is in the room, account history, open deals and questions to ask. Use for \"prep me for [company]\" or \"get me ready for [meeting]\". Not for writing up a call that already happened (use call-summary).",
+   "zip": "/packs/skills/call-prep.zip",
+   "text": "/packs/try/call-prep.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-sales/skills/call-prep",
+   "draftText": "/packs/draft/call-prep.txt",
+   "draftZip": "/packs/draft/call-prep.zip"
+  },
+  "call-summary": {
+   "title": "Call summary",
+   "dept": "sales",
+   "plugin": "business-sales",
+   "brief": "what was said, what was promised, what to paste into the CRM",
+   "good": "reps and sales leads right after a call, with a transcript, recording summary or rough notes",
+   "try": "Try call-summary using only what I paste below. Give me the summary, the next steps by owner, CRM notes, and anything we said that might not be allowed. Save nothing.\n[paste your call notes or transcript, who was on it, the company and the date, or say \"use a sample\"]",
+   "more": "Turn a finished sales call into a short summary, CRM notes to paste in and the next steps each side agreed, with a recap email draft if asked. Use for \"write up my call with [company]\", \"CRM notes from this call\" or \"recap email after my sales call\". Not for preparing for a call (use call-prep) or internal meetings (use meeting-notes).",
+   "zip": "/packs/skills/call-summary.zip",
+   "text": "/packs/try/call-summary.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-sales/skills/call-summary",
+   "draftText": "/packs/draft/call-summary.txt",
+   "draftZip": "/packs/draft/call-summary.zip"
+  },
+  "campaign-report-builder": {
+   "title": "Campaign report builder",
+   "dept": "marketing",
+   "plugin": "business-marketing",
+   "brief": "this period's numbers against goals and last period, in plain words",
+   "good": "marketing leads who copy numbers between tools every week or month",
+   "try": "Try campaign-report-builder using only what I paste below. Build the report for this period against last period and my goals, with two sentences per channel and a list of data gaps. Save nothing.\n[paste the channel exports, last period's report, the goals, and the metrics you track, or say \"use a sample\"]",
+   "more": "Build the weekly or monthly marketing report from exported numbers, with plain-language notes. Use when reporting means copying numbers between tools. Not for planning a new campaign.",
+   "zip": "/packs/skills/campaign-report-builder.zip",
+   "text": "/packs/try/campaign-report-builder.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-marketing/skills/campaign-report-builder",
+   "draftText": "/packs/draft/campaign-report-builder.txt",
+   "draftZip": "/packs/draft/campaign-report-builder.zip"
+  },
+  "change-request": {
+   "title": "IT change request",
+   "dept": "it",
+   "plugin": "business-it",
+   "brief": "a change record with risks, tests, rollback and approvals",
+   "good": "small IT setups where changes happen on the fly and nothing is written down",
+   "try": "Try the change request using only what I paste below. Draft the change record and tell me what is missing or blocking. Schedule nothing, approve nothing, save nothing.\n[paste the change plan, your change process and risk matrix, or say \"use a sample\"]",
+   "more": "Draft a change record with risks, tests, rollback and approvals. Not for making changes to systems.",
+   "zip": "/packs/skills/change-request.zip",
+   "text": "/packs/try/change-request.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-it/skills/change-request",
+   "draftText": "/packs/draft/change-request.txt",
+   "draftZip": "/packs/draft/change-request.zip"
+  },
+  "collections-reminder-drafter": {
+   "title": "Collections reminder drafter",
+   "dept": "finance",
+   "plugin": "business-finance",
+   "brief": "polite payment nudges, by age",
+   "good": "small firms where chasing late payers is irregular and awkward",
+   "try": "Try the collections reminder drafter using only what I paste below. Show me one draft reminder, the send list, and what is missing. Send nothing, save nothing.\n[say \"use a sample\": invent a short fictional example with made-up names and numbers; do not paste real records]",
+   "more": "Draft polite payment reminders for overdue invoices by age. Use when chasing late payers is irregular and awkward. Not for disputed or legal debts; pass those to a person.",
+   "zip": "/packs/skills/collections-reminder-drafter.zip",
+   "text": "/packs/try/collections-reminder-drafter.txt",
+   "phase": 1,
+   "needsFilter": true,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-finance/skills/collections-reminder-drafter",
+   "draftText": "/packs/draft/collections-reminder-drafter.txt",
+   "draftZip": "/packs/draft/collections-reminder-drafter.zip"
+  },
+  "compliance-evidence-collector": {
+   "title": "Compliance evidence collector",
+   "dept": "legal",
+   "plugin": "business-legal",
+   "brief": "an index of what proves each control",
+   "good": "small firms facing an audit or security review with evidence scattered across folders and inboxes",
+   "try": "Try the compliance evidence collector using only what I paste below. Show me the evidence index and the gaps, and draft one answer from existing evidence. Share nothing and save nothing.\n[say \"use a sample\": invent a short fictional example with made-up names and numbers; do not paste real records]",
+   "more": "Gather and organize the evidence an audit or customer security review asks for. Use when audits trigger a scramble through folders and inboxes. Not for deciding whether the company is compliant.",
+   "zip": "/packs/skills/compliance-evidence-collector.zip",
+   "text": "/packs/try/compliance-evidence-collector.txt",
+   "phase": 1,
+   "needsFilter": true,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-legal/skills/compliance-evidence-collector",
+   "draftText": "/packs/draft/compliance-evidence-collector.txt",
+   "draftZip": "/packs/draft/compliance-evidence-collector.zip"
+  },
+  "content-repurposer": {
+   "title": "Content repurposer",
+   "dept": "marketing",
+   "plugin": "business-marketing",
+   "brief": "one approved piece, a draft for each channel",
+   "good": "small teams where one piece becomes hours of rewriting for posts, emails and summaries",
+   "try": "Try the content repurposer using only what I paste below. Show me the claims you found, one draft per channel, and anything in a draft that is not in the source. Publish nothing, save nothing.\n[paste the approved piece, your channels with length and tone rules, and your brand voice notes, or say \"use a sample\"]",
+   "more": "Turn one approved piece of content into drafts for each channel. Use when one article or call becomes hours of rewriting for posts, emails and summaries. Not for writing new content that has no approved source.",
+   "zip": "/packs/skills/content-repurposer.zip",
+   "text": "/packs/try/content-repurposer.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-marketing/skills/content-repurposer",
+   "draftText": "/packs/draft/content-repurposer.txt",
+   "draftZip": "/packs/draft/content-repurposer.zip"
+  },
+  "contract-key-terms-register": {
+   "title": "Contract key terms register",
+   "dept": "legal",
+   "plugin": "business-legal",
+   "brief": "the terms, with the clause quoted",
+   "good": "small firms that cannot say when their contracts renew or what they cap",
+   "try": "Try the contract key terms register using only what I paste below. Show me one register row with clause quotes and the notice deadline arithmetic. Save nothing and send nothing.\n[say \"use a sample\": invent a short fictional example with made-up names and numbers; do not paste real records]",
+   "more": "Extract key terms from signed contracts with clause quotes and renewal dates. Not for deciding legal effect or sending notice.",
+   "zip": "/packs/skills/contract-key-terms-register.zip",
+   "text": "/packs/try/contract-key-terms-register.txt",
+   "phase": 1,
+   "needsFilter": true,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-legal/skills/contract-key-terms-register",
+   "draftText": "/packs/draft/contract-key-terms-register.txt",
+   "draftZip": "/packs/draft/contract-key-terms-register.zip"
+  },
+  "contract-review-checklist": {
+   "title": "Contract review checklist",
+   "dept": "legal",
+   "plugin": "business-legal",
+   "brief": "first read against your playbook, flags for a lawyer",
+   "good": "small firms where every contract starts with the same manual read",
+   "try": "Try the contract review checklist using only what I paste below. Show me each checklist clause as matches, differs or missing with the quote, the key dates and money terms, what a lawyer must read, and which company rules are missing. Send nothing, save nothing.\n[say \"use a sample\": invent a short fictional example with made-up names and numbers; do not paste real records]",
+   "more": "First-pass review of a contract against your checklist, a short summary that is not legal advice, and flags for a lawyer. Use when every contract starts with the same manual read. Not legal advice, and not for NDAs, which have their own triage skill.",
+   "zip": "/packs/skills/contract-review-checklist.zip",
+   "text": "/packs/try/contract-review-checklist.txt",
+   "phase": 1,
+   "needsFilter": true,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-legal/skills/contract-review-checklist",
+   "draftText": "/packs/draft/contract-review-checklist.txt",
+   "draftZip": "/packs/draft/contract-review-checklist.zip"
+  },
+  "copy-editing": {
+   "title": "Copy editing",
+   "dept": "marketing",
+   "plugin": "business-marketing",
+   "brief": "tighter, clearer copy, with your facts untouched",
+   "good": "emails, landing pages, posts and notes that need to be better without a rewrite",
+   "try": "Try copy editing using only what I paste below. Edit lightly, show clean copy and a short list of edits, and tell me anything you did not touch because it is a price, date, quote or disclaimer. Send nothing, save nothing.\n[paste the copy and, if you have it, your brand voice notes, or say \"use a sample\"]",
+   "more": "Edit, tighten, proofread or refresh existing copy, or decide whether to keep, cut or change a line. Use when a draft already exists and needs to be better without a rewrite. Not for writing new copy from scratch.",
+   "zip": "/packs/skills/copy-editing.zip",
+   "text": "/packs/try/copy-editing.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-marketing/skills/copy-editing",
+   "draftText": "/packs/draft/copy-editing.txt",
+   "draftZip": "/packs/draft/copy-editing.zip"
+  },
+  "decision-brief": {
+   "title": "Decision brief",
+   "dept": "leaders",
+   "plugin": "business-leaders",
+   "brief": "one page to decide from, including what happens if you do nothing",
+   "good": "leaders and managers about to ask for, or make, an approval",
+   "try": "Try decision-brief using only what I paste below. Give me a one-page brief with options including doing nothing, costs, risks, a recommendation and who to consult. Save nothing.\n[paste the question, the options you know, the evidence, who decides and by when, or say \"use a sample\"]",
+   "more": "Turn a question that needs a decision into one page: options, costs, risks, a recommendation and what happens if nothing is done. Use before asking for approval. Not for recording a decision already made; use a decision log.",
+   "zip": "/packs/skills/decision-brief.zip",
+   "text": "/packs/try/decision-brief.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-leaders/skills/decision-brief",
+   "draftText": "/packs/draft/decision-brief.txt",
+   "draftZip": "/packs/draft/decision-brief.zip"
+  },
+  "decision-log": {
+   "title": "Decision log",
+   "dept": "shared",
+   "plugin": "business-core",
+   "brief": "each decision written down once, with owner and date",
+   "good": "teams where decisions get lost in threads and meetings",
+   "try": "Try the decision log using only what I paste below. Show me the decisions, who owns each, and a draft log entry. Save nothing and file nothing.\n[paste meeting notes or a thread, and the log or template if you have one, or say \"use a sample\"]",
+   "more": "Capture a decision, or a list of them, in a dated log with owner and status. Use when decisions get lost in threads and meetings. Drafts a note, and never silently edits the log. Not for weighing options before a decision is made.",
+   "zip": "/packs/skills/decision-log.zip",
+   "text": "/packs/try/decision-log.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-core/skills/decision-log",
+   "draftText": "/packs/draft/decision-log.txt",
+   "draftZip": "/packs/draft/decision-log.zip"
+  },
+  "doc-and-proposal-writer": {
+   "title": "Documents",
+   "dept": "shared",
+   "plugin": "business-core",
+   "brief": "a first draft from your brief",
+   "good": "anyone who needs a first draft of a business document",
+   "try": "Try the document writer using only what I paste below. Show me the draft, the gaps, and which template you used. Send nothing, save nothing.\n[paste your brief, the facts to include, and a template or past example, or say \"use a sample\"]",
+   "more": "Draft a business document or proposal from a brief, a template if one exists, and approved facts. Use when a letter, memo or proposal needs a first draft. Each send requires explicit approval. Not for short email replies. For a priced customer quote, use quote-proposal-drafter if you have it.",
+   "zip": "/packs/skills/doc-and-proposal-writer.zip",
+   "text": "/packs/try/doc-and-proposal-writer.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-core/skills/doc-and-proposal-writer",
+   "draftText": "/packs/draft/doc-and-proposal-writer.txt",
+   "draftZip": "/packs/draft/doc-and-proposal-writer.zip"
+  },
+  "doc-summarizer": {
+   "title": "Summaries",
+   "dept": "shared",
+   "plugin": "business-core",
+   "brief": "the key points, the asks, and when you still need the original",
+   "good": "catching up before a call, getting the asks out of a PDF, a short brief to share",
+   "try": "Try doc-summarizer using only what I paste below. Summarize it in half a screen: key points, any decisions or asks, and when I need the original. Save nothing.\n[paste or attach the document, and say why you need it: catch-up, a decision, or to share, or say \"use a sample\"]",
+   "more": "Summarize a document into key points, decisions and asks, and when to open the original. Use when a long file must be caught up on. Does not copy the file into the shared folders. Not when the exact wording matters, such as signing a contract.",
+   "zip": "/packs/skills/doc-summarizer.zip",
+   "text": "/packs/try/doc-summarizer.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-core/skills/doc-summarizer",
+   "draftText": "/packs/draft/doc-summarizer.txt",
+   "draftZip": "/packs/draft/doc-summarizer.zip"
+  },
+  "email-writer": {
+   "title": "Email drafts",
+   "dept": "shared",
+   "plugin": "business-core",
+   "brief": "a short reply, follow-up, decline or ask, in your voice",
+   "good": "anyone who spends too long on routine replies",
+   "try": "Try the email writer using only what I paste below. Show me one draft, which tone sources you used, and what is missing. Send nothing, save nothing.\n[paste the email you received, and say what you want to say; add one or two emails you have written to a similar person if you like, or say \"use a sample\"]",
+   "more": "Draft an email in the person's tone, using brand and role context: a reply, follow-up, decline or ask. Each send requires explicit approval. Not for newsletters or formal HR letters.",
+   "zip": "/packs/skills/email-writer.zip",
+   "text": "/packs/try/email-writer.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-core/skills/email-writer",
+   "draftText": "/packs/draft/email-writer.txt",
+   "draftZip": "/packs/draft/email-writer.zip"
+  },
+  "escalation-summary": {
+   "title": "Escalation summary",
+   "dept": "support",
+   "plugin": "business-support",
+   "brief": "a one-page handoff for tier 2 or an approved vendor",
+   "good": "support agents and leads handing a ticket up",
+   "try": "Try escalation-summary using only what I paste below. Make a one-page handoff for [tier 2 / the vendor / not sure]. Save nothing.\n[paste the ticket thread and the escalation route, or say \"use a sample\"]",
+   "more": "Turn a ticket thread into a one-page handoff for tier 2 or an approved vendor. Not for sending customer information.",
+   "zip": "/packs/skills/escalation-summary.zip",
+   "text": "/packs/try/escalation-summary.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-support/skills/escalation-summary",
+   "draftText": "/packs/draft/escalation-summary.txt",
+   "draftZip": "/packs/draft/escalation-summary.zip"
+  },
+  "feedback-themer": {
+   "title": "Feedback themer",
+   "dept": "product",
+   "plugin": "business-product",
+   "brief": "what customers raise most, with counts and real quotes",
+   "good": "product owners and support leads facing a pile of feedback with no clear picture",
+   "try": "Try feedback-themer using only the feedback I paste below. Group it into themes with counts and two quotes each, list anything unthemed, and say what is unclear. Save nothing.\n[paste the feedback, the period, and the product areas or roadmap if you have them, or say \"use a sample\"]",
+   "more": "Group customer feedback into themes with counts and example quotes. Use when feedback piles up in inboxes, surveys and calls without a clear picture. Not for answering individual customers.",
+   "zip": "/packs/skills/feedback-themer.zip",
+   "text": "/packs/try/feedback-themer.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-product/skills/feedback-themer",
+   "draftText": "/packs/draft/feedback-themer.txt",
+   "draftZip": "/packs/draft/feedback-themer.zip"
+  },
+  "follow-ups": {
+   "title": "Follow-ups",
+   "dept": "shared",
+   "plugin": "business-core",
+   "brief": "promises you owe, replies you are waiting for",
+   "good": "sales, account managers, EAs, project leads, anyone who \"promised and forgot\"",
+   "try": "Try follow-ups using only my sent mail headers from the last 14 days (or this pasted list). Show what I owe, what I'm waiting on, and one drafted nudge. Do not send or save anything.",
+   "more": "Track promises I owe and replies I am waiting for. Draft nudges with sources and dates. Not for payment collection.",
+   "zip": "/packs/skills/follow-ups.zip",
+   "text": "/packs/try/follow-ups.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-core/skills/follow-ups",
+   "draftText": "/packs/draft/follow-ups.txt",
+   "draftZip": "/packs/draft/follow-ups.zip"
+  },
+  "hr-letter-drafter": {
+   "title": "HR letter drafter",
+   "dept": "hr",
+   "plugin": "business-hr",
+   "brief": "standard letters from approved terms",
+   "good": "small teams that write standard letters by hand",
+   "try": "Try the HR letter drafter using only what I paste below. Show me one draft, the review flags, and anything missing. Send nothing, save nothing.\n[say \"use a sample\": invent a short fictional example with made-up names and numbers; do not paste real records]",
+   "more": "Draft offer letters and other HR letters from approved facts and a template. Use when a standard letter is written by hand. Never invents pay or terms. Not for disciplinary or dismissal decisions, which need HR and legal review.",
+   "zip": "/packs/skills/hr-letter-drafter.zip",
+   "text": "/packs/try/hr-letter-drafter.txt",
+   "phase": 1,
+   "needsFilter": true,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-hr/skills/hr-letter-drafter",
+   "draftText": "/packs/draft/hr-letter-drafter.txt",
+   "draftZip": "/packs/draft/hr-letter-drafter.zip"
+  },
+  "interview-question-writer": {
+   "title": "Interview question writer",
+   "dept": "hr",
+   "plugin": "business-hr",
+   "brief": "job-related questions and a simple score guide",
+   "good": "hiring managers who need a consistent first question set",
+   "try": "Try the interview question writer using only what I paste below. Show me the questions, the score guide if I ask, and anything you changed. Send nothing, save nothing.\n[paste the job description or must-haves and the interview stage, or say \"use a sample\"]",
+   "more": "Draft job-related interview questions and a simple score guide from the job description. Use when a hiring manager needs a first question set. Avoids unlawful questions. Not for scoring or ranking real candidates.",
+   "zip": "/packs/skills/interview-question-writer.zip",
+   "text": "/packs/try/interview-question-writer.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-hr/skills/interview-question-writer",
+   "draftText": "/packs/draft/interview-question-writer.txt",
+   "draftZip": "/packs/draft/interview-question-writer.zip"
+  },
+  "invoice-receipt-intake": {
+   "title": "Invoice receipt intake",
+   "dept": "finance",
+   "plugin": "business-finance",
+   "brief": "a clean table, an exceptions list, and nothing posted",
+   "good": "bookkeepers and anyone retyping paperwork into the accounting system",
+   "try": "Try invoice-receipt-intake using only the files I paste below. Give me a table, an exceptions list, and the company rules you used or still need. Save nothing and post nothing.\n[say \"use a sample\": invent a short fictional example with made-up names and numbers; do not paste real records]",
+   "more": "Read invoices and receipts into a clean table ready for entry. Use when someone retypes paperwork into the accounting system. Not for approving or paying anything.",
+   "zip": "/packs/skills/invoice-receipt-intake.zip",
+   "text": "/packs/try/invoice-receipt-intake.txt",
+   "phase": 1,
+   "needsFilter": true,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-finance/skills/invoice-receipt-intake",
+   "draftText": "/packs/draft/invoice-receipt-intake.txt",
+   "draftZip": "/packs/draft/invoice-receipt-intake.zip"
+  },
+  "job-description-writer": {
+   "title": "Job description writer",
+   "dept": "hr",
+   "plugin": "business-hr",
+   "brief": "a posting from the work, not a wish list",
+   "good": "hiring managers writing a new or updated posting",
+   "try": "Try the job description writer using only what I paste below. Show me the draft, the wording flags, and what is missing. Post nothing, save nothing.\n[paste the role, must-haves and (if approved) the pay range, or say \"use a sample\"]",
+   "more": "Draft a job description from the role, must-haves and pay range the person supplies. Use when a new or updated posting is written from scratch. Does not post the job. Not for deciding pay or grading.",
+   "zip": "/packs/skills/job-description-writer.zip",
+   "text": "/packs/try/job-description-writer.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-hr/skills/job-description-writer",
+   "draftText": "/packs/draft/job-description-writer.txt",
+   "draftZip": "/packs/draft/job-description-writer.zip"
+  },
+  "knowledge-gap-finder": {
+   "title": "Knowledge gap finder",
+   "dept": "support",
+   "plugin": "business-support",
+   "brief": "the questions your help center does not answer",
+   "good": "support leads who see the same question come back every week",
+   "try": "Try the knowledge gap finder using only what I paste below. Show the top gaps with ticket counts, one draft article with facts to confirm, and what is missing. Publish and save nothing.\n[paste anonymised ticket subjects, your article titles, and one answer agents gave, or say \"use a sample\"]",
+   "more": "Find questions customers keep asking that your help center does not answer, and draft the missing articles. Use when the same question returns weekly. Not for replying to an open ticket.",
+   "zip": "/packs/skills/knowledge-gap-finder.zip",
+   "text": "/packs/try/knowledge-gap-finder.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-support/skills/knowledge-gap-finder",
+   "draftText": "/packs/draft/knowledge-gap-finder.txt",
+   "draftZip": "/packs/draft/knowledge-gap-finder.zip"
+  },
+  "lead-followup-drafter": {
+   "title": "Lead follow-up drafter",
+   "dept": "sales",
+   "plugin": "business-sales",
+   "brief": "a specific nudge for each quiet lead",
+   "good": "small sales teams whose follow-up is slow or uneven",
+   "try": "Try the lead follow-up drafter using only what I paste below. Show me the top lead, one draft, and what is missing. Send nothing, save nothing.\n[paste your open leads (name, stage, last contact, notes) and your follow-up rules if you have them, or say \"use a sample\"]",
+   "more": "Draft a timely, specific follow-up for each open lead, and short CRM notes, from the CRM record and the thread. Use when leads go quiet because follow-up is slow or uneven. Not for cold outreach to people with no record.",
+   "zip": "/packs/skills/lead-followup-drafter.zip",
+   "text": "/packs/try/lead-followup-drafter.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-sales/skills/lead-followup-drafter",
+   "draftText": "/packs/draft/lead-followup-drafter.txt",
+   "draftZip": "/packs/draft/lead-followup-drafter.zip"
+  },
+  "license-asset-reconciler": {
+   "title": "License asset reconciler",
+   "dept": "it",
+   "plugin": "business-it",
+   "brief": "who has what, and what is paid for",
+   "good": "small offices where nobody knows what is paid for or who has what",
+   "try": "Try the license and asset reconciler using only what I paste below. Show me the flagged licenses and devices, both source rows for each, and the possible monthly cost. Change nothing and buy nothing.\n[paste the staff list, device list and license list, or say \"use a sample\"]",
+   "more": "Compare people, devices and licenses to find unused, missing and duplicate items. Use when nobody knows what is paid for or who has what. Not for cancelling or buying licenses.",
+   "zip": "/packs/skills/license-asset-reconciler.zip",
+   "text": "/packs/try/license-asset-reconciler.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-it/skills/license-asset-reconciler",
+   "draftText": "/packs/draft/license-asset-reconciler.txt",
+   "draftZip": "/packs/draft/license-asset-reconciler.zip"
+  },
+  "meeting-notes": {
+   "title": "Meeting notes",
+   "dept": "shared",
+   "plugin": "business-core",
+   "brief": "decisions, actions, owners and dates, each with where it came from",
+   "good": "anyone leaving an internal meeting with actions to track",
+   "try": "Try meeting-notes using only the notes or transcript I paste below. Give me the recap, decisions apart from proposals, one action per line with owner and date, and a draft follow-up. Save nothing and send nothing.\n[paste the notes or transcript with the meeting title and date, and who the follow-up is for, or say \"use a sample\"]",
+   "more": "Find the latest meeting or use supplied notes. Extract decisions, actions, owners and due dates. Not for inventing a transcript.",
+   "zip": "/packs/skills/meeting-notes.zip",
+   "text": "/packs/try/meeting-notes.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-core/skills/meeting-notes",
+   "draftText": "/packs/draft/meeting-notes.txt",
+   "draftZip": "/packs/draft/meeting-notes.zip"
+  },
+  "month-end-close": {
+   "title": "Month-end close checklist",
+   "dept": "finance",
+   "plugin": "business-finance",
+   "brief": "tasks, reconciliations and exception notes for the controller",
+   "good": "small finance teams closing each month from a checklist and spreadsheets",
+   "try": "Try the month-end close using only what I paste below. Show me the task list, one reconciliation, and one exception note. Post nothing and save nothing.\n[say \"use a sample\": invent a short fictional example with made-up names and numbers; do not paste real records]",
+   "more": "Track close tasks, reconcile balances and draft notes for controller review. Not for posting entries or closing books.",
+   "zip": "/packs/skills/month-end-close.zip",
+   "text": "/packs/try/month-end-close.txt",
+   "phase": 1,
+   "needsFilter": true,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-finance/skills/month-end-close",
+   "draftText": "/packs/draft/month-end-close.txt",
+   "draftZip": "/packs/draft/month-end-close.zip"
+  },
+  "morning-brief": {
+   "title": "Morning brief",
+   "dept": "shared",
+   "plugin": "business-core",
+   "brief": "what needs you first today",
+   "good": "managers with many decisions, busy inboxes, heavy meeting days, returning from leave, anyone \"always behind\"",
+   "try": "Try the morning brief using only what I paste below. Show me the result, your coverage, and one adjustment. Save nothing.\n[paste today's calendar and a few email subjects, or say \"use a sample\"]",
+   "more": "Brief me on decisions, meetings, tasks and blockers since my last brief. Set up once and tune weekly. Not for writing replies.",
+   "zip": "/packs/skills/morning-brief.zip",
+   "text": "/packs/try/morning-brief.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-core/skills/morning-brief",
+   "draftText": "/packs/draft/morning-brief.txt",
+   "draftZip": "/packs/draft/morning-brief.zip"
+  },
+  "my-ai-settings": {
+   "title": "My AI settings",
+   "dept": "shared",
+   "plugin": "business-core",
+   "brief": "see, change, undo or forget what your AI has learned about you",
+   "good": "anyone who wants to know or control what their AI remembers",
+   "try": "Try my-ai-settings using only what I paste below. Show me my settings as a list with the value, date and source for each, and tell me what Show, Change, Undo and Forget would do. Change nothing, save nothing.\n[paste a redacted copy of your notes file, or say \"use a sample\"]",
+   "more": "Show, change, undo or forget learned preferences across skills and control how suggestions work. Not for editing company policy.",
+   "zip": "/packs/skills/my-ai-settings.zip",
+   "text": "/packs/try/my-ai-settings.txt",
+   "phase": 2,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-core/skills/my-ai-settings",
+   "draftText": "/packs/draft/my-ai-settings.txt",
+   "draftZip": "/packs/draft/my-ai-settings.zip"
+  },
+  "new-hire-ramp": {
+   "title": "New hire ramp",
+   "dept": "hr",
+   "plugin": "business-hr",
+   "brief": "a guided first week from what you already have written down",
+   "good": "small teams where a new starter spends weeks asking where things live",
+   "try": "Try the new hire ramp using only what I paste below. Show me the week plan, reading list, welcome draft and access checklist, and mark every gap. Create no accounts, send nothing, save nothing.\n[say \"use a sample\": invent a short fictional example with made-up names and numbers; do not paste real records]",
+   "more": "Build a guided first week from approved SOPs, decision logs and role context so a new hire reaches useful work faster. Use when starting takes too long to get caught up. Not for performance reviews.",
+   "zip": "/packs/skills/new-hire-ramp.zip",
+   "text": "/packs/try/new-hire-ramp.txt",
+   "phase": 1,
+   "needsFilter": true,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-hr/skills/new-hire-ramp",
+   "draftText": "/packs/draft/new-hire-ramp.txt",
+   "draftZip": "/packs/draft/new-hire-ramp.zip"
+  },
+  "newsletter-drafter": {
+   "title": "Newsletter drafter",
+   "dept": "marketing",
+   "plugin": "business-marketing",
+   "brief": "this issue, from stories you approved",
+   "good": "small teams that assemble a recurring update by hand",
+   "try": "Try the newsletter drafter using only what I paste below. Show me the draft issue, the link-check list, and what is missing. Send nothing, save nothing.\n[paste last month's issue and this month's approved items, or say \"use a sample\"]",
+   "more": "Draft a newsletter from approved stories, links and brand notes. Use when a recurring email update is assembled by hand. Each send requires explicit approval. Not for one-on-one email.",
+   "zip": "/packs/skills/newsletter-drafter.zip",
+   "text": "/packs/try/newsletter-drafter.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-marketing/skills/newsletter-drafter",
+   "draftText": "/packs/draft/newsletter-drafter.txt",
+   "draftZip": "/packs/draft/newsletter-drafter.zip"
+  },
+  "objection-handler": {
+   "title": "Objection handler",
+   "dept": "sales",
+   "plugin": "business-sales",
+   "brief": "an honest answer when a customer pushes back",
+   "good": "reps who freeze on price, timing, terms or competitor objections",
+   "try": "Try the objection handler using only what I paste below. Show me one spoken answer, the question to ask, and what is missing. Send nothing, save nothing.\n[paste what the customer said, the deal stage, and your approved facts and discount rules, or say \"use a sample\"]",
+   "more": "Prepare honest answers when a customer pushes back on price, timing, terms or a competitor, using only approved facts. Use whenever a customer said \"too expensive\", \"your price is too high\" or \"not now\", including when the person wants to put a discount in the reply. It checks any discount against the company rules first. Not for support complaints.",
+   "zip": "/packs/skills/objection-handler.zip",
+   "text": "/packs/try/objection-handler.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-sales/skills/objection-handler",
+   "draftText": "/packs/draft/objection-handler.txt",
+   "draftZip": "/packs/draft/objection-handler.zip"
+  },
+  "offboarding-handover": {
+   "title": "Offboarding handover",
+   "dept": "operations",
+   "plugin": "business-operations",
+   "brief": "keep what the leaver knows",
+   "good": "small teams where one person's departure would take context with them",
+   "try": "Try the offboarding handover using only what I paste below. Show me the handover pack, the knowledge-base change list, how many items are manager-only, and the access checklist. Revoke nothing, move nothing, send nothing, save nothing.\n[say \"use a sample\": invent a short fictional example with made-up names and numbers; do not paste real records]",
+   "more": "When someone leaves, collect their work, decisions and context into a handover pack and the shared knowledge base so the company keeps it. Use whenever a departure would take context with them. Not for the HR or legal side of someone leaving.",
+   "zip": "/packs/skills/offboarding-handover.zip",
+   "text": "/packs/try/offboarding-handover.txt",
+   "phase": 1,
+   "needsFilter": true,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-operations/skills/offboarding-handover",
+   "draftText": "/packs/draft/offboarding-handover.txt",
+   "draftZip": "/packs/draft/offboarding-handover.zip"
+  },
+  "one-on-one-prep": {
+   "title": "One-on-one prep",
+   "dept": "leaders",
+   "plugin": "business-leaders",
+   "brief": "what was agreed, what moved, what to ask",
+   "good": "managers who meet team members regularly and want to walk in prepared",
+   "try": "Try the one-on-one prep using only what I paste below. Show me one agenda and what you could not check. Send and save nothing.\n[paste last meeting's notes or agreed actions, and a few recent items with that person, or say \"use a sample\"]",
+   "more": "Prepare for a one-on-one: what was agreed last time, what has moved and a few good questions. Use before meeting someone on the team. Not for performance ratings.",
+   "zip": "/packs/skills/one-on-one-prep.zip",
+   "text": "/packs/try/one-on-one-prep.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-leaders/skills/one-on-one-prep",
+   "draftText": "/packs/draft/one-on-one-prep.txt",
+   "draftZip": "/packs/draft/one-on-one-prep.zip"
+  },
+  "pipeline-hygiene-review": {
+   "title": "Pipeline hygiene review",
+   "dept": "sales",
+   "plugin": "business-sales",
+   "brief": "find stale, duplicate and incomplete deals",
+   "good": "sales leads before a forecast or a pipeline review",
+   "try": "Try the pipeline hygiene review using only what I paste below. Show me the findings, one proposed change list, and what is missing. Change nothing, save nothing.\n[paste a deals export (deal, owner, stage, amount, close date, last activity), your stage rules and today's date, or say \"use a sample\"]",
+   "more": "Find stale, duplicate or incomplete deals in a CRM export and propose fixes. Use before a forecast or pipeline review when the data is untrusted. Not for forecasting revenue (use sales-forecast).",
+   "zip": "/packs/skills/pipeline-hygiene-review.zip",
+   "text": "/packs/try/pipeline-hygiene-review.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-sales/skills/pipeline-hygiene-review",
+   "draftText": "/packs/draft/pipeline-hygiene-review.txt",
+   "draftZip": "/packs/draft/pipeline-hygiene-review.zip"
+  },
+  "policy-attestation-tracker": {
+   "title": "Policy attestation tracker",
+   "dept": "legal",
+   "plugin": "business-legal",
+   "brief": "who still needs to sign what",
+   "good": "small firms chasing sign-offs by hand",
+   "try": "Try the policy attestation tracker using only what I paste below. Show me completion by policy, who is missing what, and one draft reminder. Send nothing and save nothing.\n[say \"use a sample\": invent a short fictional example with made-up names and numbers; do not paste real records]",
+   "more": "Track who has read and signed required policies and draft reminders for the rest. Use when chasing sign-offs and training is manual. Not for writing or interpreting policy.",
+   "zip": "/packs/skills/policy-attestation-tracker.zip",
+   "text": "/packs/try/policy-attestation-tracker.txt",
+   "phase": 1,
+   "needsFilter": true,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-legal/skills/policy-attestation-tracker",
+   "draftText": "/packs/draft/policy-attestation-tracker.txt",
+   "draftZip": "/packs/draft/policy-attestation-tracker.zip"
+  },
+  "policy-writer": {
+   "title": "HR policy writer",
+   "dept": "hr",
+   "plugin": "business-hr",
+   "brief": "a first draft of a workplace policy or a revision",
+   "good": "small firms that run on habit and need a written policy, or need an old one brought up to date",
+   "try": "Try the policy writer using only what I paste below. Draft the policy, or the revision with old and new side by side, mark every gap, and list what HR or legal must check. Publish nothing, save nothing.\n[paste the existing policy if any, the changes that are approved, who owns it, the roles and locations covered, or say \"use a sample\"]",
+   "more": "Draft a workplace policy or a revision from approved facts and current practice. Not for issuing policy or giving legal advice.",
+   "zip": "/packs/skills/policy-writer.zip",
+   "text": "/packs/try/policy-writer.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-hr/skills/policy-writer",
+   "draftText": "/packs/draft/policy-writer.txt",
+   "draftZip": "/packs/draft/policy-writer.zip"
+  },
+  "project-risk-register-updater": {
+   "title": "Project risk register updater",
+   "dept": "product",
+   "plugin": "business-product",
+   "brief": "a change list, not an overwrite",
+   "good": "projects where the register is out of date by the time it is needed",
+   "try": "Try the project risk register updater using only what I paste below. Show me the change list, the top five risks and any with no owner. Change nothing and send nothing.\n[paste the current register and this week's notes, or say \"use a sample\"]",
+   "more": "Update the project risk and issue log from recent notes and status updates. Use when the risk register is out of date by the time it is needed. Not for the weekly status report.",
+   "zip": "/packs/skills/project-risk-register-updater.zip",
+   "text": "/packs/try/project-risk-register-updater.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-product/skills/project-risk-register-updater",
+   "draftText": "/packs/draft/project-risk-register-updater.txt",
+   "draftZip": "/packs/draft/project-risk-register-updater.zip"
+  },
+  "quote-proposal-drafter": {
+   "title": "Quote and proposal drafter",
+   "dept": "sales",
+   "plugin": "business-sales",
+   "brief": "your template and price list, filled in",
+   "good": "small firms where proposals take hours of copy and paste",
+   "try": "Try the quote drafter using only what I paste below. Show me the draft, the assumptions, and what is missing. Send nothing, save nothing.\n[paste the client brief, your price list and template, or say \"use a sample\"]",
+   "more": "Assemble a quote or proposal from your template, price list and the client brief. Use when proposals take hours of copy and paste. Not for agreeing prices or discounts.",
+   "zip": "/packs/skills/quote-proposal-drafter.zip",
+   "text": "/packs/try/quote-proposal-drafter.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-sales/skills/quote-proposal-drafter",
+   "draftText": "/packs/draft/quote-proposal-drafter.txt",
+   "draftZip": "/packs/draft/quote-proposal-drafter.zip"
+  },
+  "research-brief": {
+   "title": "Research brief",
+   "dept": "shared",
+   "plugin": "business-core",
+   "brief": "an answer first, then evidence, with a source for every claim",
+   "good": "a question that needs a cited page, comparing two or three products on attributes you choose",
+   "try": "Try research-brief using only the sources I paste below. Answer my question in a short brief with a citation on every claim, and list what the sources do not cover. Save nothing.\n[paste your question, who it is for, the length you want, and the sources, or say \"use a sample\"]",
+   "more": "Draft a research brief or a competitive comparison from sources the person names or approves. Use when a question needs a cited short brief, not a guess. Does not invent facts. Not for questions already answered in a company document.",
+   "zip": "/packs/skills/research-brief.zip",
+   "text": "/packs/try/research-brief.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-core/skills/research-brief",
+   "draftText": "/packs/draft/research-brief.txt",
+   "draftZip": "/packs/draft/research-brief.zip"
+  },
+  "sales-forecast": {
+   "title": "Sales forecast",
+   "dept": "sales",
+   "plugin": "business-sales",
+   "brief": "low, expected and high, with the working shown",
+   "good": "sales leads who need a number for the boss and want to see how it was reached",
+   "try": "Try the sales forecast using only what I paste below. Show low, expected and high against target with the working, and what is missing. Save and submit nothing.\n[paste a deals export, the period, the target, and your stage chances or categories, or say \"use a sample\"]",
+   "more": "Build a sales forecast for a month or quarter from deals that are pasted in or exported, with the math shown and the risky deals named. Use whenever someone asks to forecast a period, wants one number for the boss, or asks \"will we hit target\", even if the sums look simple. Not for cleaning up the pipeline (use pipeline-hygiene-review) or company budgets.",
+   "zip": "/packs/skills/sales-forecast.zip",
+   "text": "/packs/try/sales-forecast.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-sales/skills/sales-forecast",
+   "draftText": "/packs/draft/sales-forecast.txt",
+   "draftZip": "/packs/draft/sales-forecast.zip"
+  },
+  "shared-context": {
+   "title": "Company context",
+   "dept": "shared",
+   "plugin": "business-core",
+   "brief": "find the rule, check it is current, tell the owner when it is not",
+   "good": "\"what is our rule for this\", \"is this current\", \"tell the owner this is out of date\"",
+   "try": "Try shared-context using only what I paste below. Answer my question from the pasted files, name the file and its owner behind each rule, say if any is past its review date, and draft a note for the owner if something is missing. Change nothing, save nothing.\n[paste the relevant context file text and your question, or say \"use a sample\"]",
+   "more": "Help a person use the company's shared context folders: find the right file, check it is current, and draft a note for its owner when something is missing or wrong. Use for \"what is our rule for this\", \"is this current\" or \"tell the owner this is out of date\". Not for storing secrets, personal data or client data.",
+   "zip": "/packs/skills/shared-context.zip",
+   "text": "/packs/try/shared-context.txt",
+   "phase": 3,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-core/skills/shared-context",
+   "draftText": "/packs/draft/shared-context.txt",
+   "draftZip": "/packs/draft/shared-context.zip"
+  },
+  "skill-feedback": {
+   "title": "Skill feedback",
+   "dept": "shared",
+   "plugin": "business-core",
+   "brief": "tell us what went wrong in one safe line",
+   "good": "anyone whose skill got something wrong, and skill owners reviewing the month",
+   "try": "Try skill-feedback using only what I tell you. I will give you one line about what went wrong. Show me the cleaned-up line, what you removed, and where it would go. Send nothing, save nothing.\n[describe what went wrong in one line, or say \"use a sample\"]",
+   "more": "Share an approved one-line correction without message content or prepare an owner\u2019s monthly summary. Not for editing skills automatically.",
+   "zip": "/packs/skills/skill-feedback.zip",
+   "text": "/packs/try/skill-feedback.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-core/skills/skill-feedback",
+   "draftText": "/packs/draft/skill-feedback.txt",
+   "draftZip": "/packs/draft/skill-feedback.zip"
+  },
+  "skill-finder": {
+   "title": "Skill finder",
+   "dept": "shared",
+   "plugin": "business-core",
+   "brief": "which skills fit your real work",
+   "good": "someone new to the kit, or who asks \"where do I start\" or \"what could you take off my plate\"",
+   "try": "Try skill-finder using only what I tell you. Do not read my mail or calendar. Ask me one question at a time, then show me which of this kit's skills fit, up to three, with the reason for each. Save nothing.",
+   "more": "Find the skills in this kit that fit someone's real work, and recommend a full set in three groups. With their OK it looks at two weeks of sent mail and calendar first, then interviews them one question at a time. Use for \"which skills should I use\", \"find skills for me\", \"where do I start with this kit\" or \"what could you take off my plate\". Not for doing one clear task (use that skill) or sorting today's inbox (use morning-brief).",
+   "zip": "/packs/skills/skill-finder.zip",
+   "text": "/packs/try/skill-finder.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-core/skills/skill-finder",
+   "draftText": "/packs/draft/skill-finder.txt",
+   "draftZip": "/packs/draft/skill-finder.zip"
+  },
+  "sop-from-notes": {
+   "title": "SOPs from notes",
+   "dept": "shared",
+   "plugin": "business-core",
+   "brief": "a clear procedure from what is in someone's head",
+   "good": "processes that only one person knows and nobody has written down",
+   "try": "Try the SOP from notes using only what I paste below. Show me the numbered steps with who, tool and done condition, the unclear steps, and the questions for the owner. Publish nothing, save nothing.\n[paste the notes, the process owner's name, and your SOP template if you have one, or say \"use a sample\"]",
+   "more": "Turn rough notes, a recording transcript or screenshots into a clear SOP. Use when a process lives in one person's head. Not for collecting SOPs that already exist (use sop-intake) or changing an approved one without its owner.",
+   "zip": "/packs/skills/sop-from-notes.zip",
+   "text": "/packs/try/sop-from-notes.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-core/skills/sop-from-notes",
+   "draftText": "/packs/draft/sop-from-notes.txt",
+   "draftZip": "/packs/draft/sop-from-notes.zip"
+  },
+  "sop-intake": {
+   "title": "SOP intake",
+   "dept": "shared",
+   "plugin": "business-core",
+   "brief": "which company rules you have, which are missing, which are approved",
+   "good": "a department starting out, or one where a skill needs a rule that is missing or out of date",
+   "try": "Try SOP intake using only what I paste below. Show me the section lineup against the checklist (received, missing, unclear), what you would ask for, and nothing extracted until I confirm the lineup. Save nothing.\n[name your department and paste an existing guide or outline, or say \"use a sample\"]",
+   "more": "Request, inventory and approve a department's standard operating procedures so skills have the context they need. Use when starting a department or when a required SOP section is missing or stale. Not for writing a new SOP (use sop-from-notes).",
+   "zip": "/packs/skills/sop-intake.zip",
+   "text": "/packs/try/sop-intake.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-core/skills/sop-intake",
+   "draftText": "/packs/draft/sop-intake.txt",
+   "draftZip": "/packs/draft/sop-intake.zip"
+  },
+  "status-update": {
+   "title": "Status update",
+   "dept": "shared",
+   "plugin": "business-core",
+   "brief": "a standup or weekly draft from what is already recorded",
+   "good": "managers and team leads who write the same update every week",
+   "try": "Try the status update using only what I paste below. Draft one update, show what you could not check, and offer one adjustment. Send and save nothing.\n[paste last week's update and this week's notes or task list, or say \"use a sample\"]",
+   "more": "Draft a standup or weekly update for me, my team or operations, with progress and blockers. Not for changing project records.",
+   "zip": "/packs/skills/status-update.zip",
+   "text": "/packs/try/status-update.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-core/skills/status-update",
+   "draftText": "/packs/draft/status-update.txt",
+   "draftZip": "/packs/draft/status-update.zip"
+  },
+  "support-ticket-router": {
+   "title": "Support ticket router",
+   "dept": "support",
+   "plugin": "business-support",
+   "brief": "type, urgency and owner for each ticket",
+   "good": "small support teams where tickets wait because someone must read each one first",
+   "try": "Try the support ticket router using only what I paste below. Show me a routing table (category, urgency, owner, deadline), duplicates, unclear tickets and missing rules. Change nothing, save nothing.\n[paste the tickets and your categories and urgency rules, or say \"use a sample\"]",
+   "more": "Sort incoming tickets by type, urgency and owner and propose routing. Use when tickets wait because someone must read each one first. Not for writing the reply.",
+   "zip": "/packs/skills/support-ticket-router.zip",
+   "text": "/packs/try/support-ticket-router.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-support/skills/support-ticket-router",
+   "draftText": "/packs/draft/support-ticket-router.txt",
+   "draftZip": "/packs/draft/support-ticket-router.zip"
+  },
+  "task-and-project-tracker": {
+   "title": "Tasks",
+   "dept": "shared",
+   "plugin": "business-core",
+   "brief": "one current list, with the gaps showing",
+   "good": "small projects and one person's open work this week, when work lives in notes and chat instead of a current list",
+   "try": "Try the task and project tracker using only what I paste below. Show me the list, the gaps, and a draft status update. Save nothing and change nothing.\n[paste meeting actions, notes or a tracker export, plus the project name and time window, or say \"use a sample\"]",
+   "more": "Track open tasks and a small project: owners, dates, status, blockers, and a draft update. Use when work lives in notes and chat instead of a current list. Drafts only. Not for large programs that have a project tool.",
+   "zip": "/packs/skills/task-and-project-tracker.zip",
+   "text": "/packs/try/task-and-project-tracker.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-core/skills/task-and-project-tracker",
+   "draftText": "/packs/draft/task-and-project-tracker.txt",
+   "draftZip": "/packs/draft/task-and-project-tracker.zip"
+  },
+  "triage-nda": {
+   "title": "NDA triage",
+   "dept": "legal",
+   "plugin": "business-legal",
+   "brief": "green, yellow or red against your own playbook",
+   "good": "small firms that receive NDAs and need to know who must read each one",
+   "try": "Try NDA triage using only what I paste below. Show me the classification with reasons, the clause comparison, open questions and who should review. Send nothing, save nothing.\n[say \"use a sample\": invent a short fictional example with made-up names and numbers; do not paste real records]",
+   "more": "Sort an incoming NDA into green (likely standard), yellow (counsel review) or red (full legal review), with the reasons. Use when a new NDA arrives and someone needs to know who must look at it. Not legal advice, and not for other kinds of contract.",
+   "zip": "/packs/skills/triage-nda.zip",
+   "text": "/packs/try/triage-nda.txt",
+   "phase": 1,
+   "needsFilter": true,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-legal/skills/triage-nda",
+   "draftText": "/packs/draft/triage-nda.txt",
+   "draftZip": "/packs/draft/triage-nda.zip"
+  },
+  "vendor-renewal-tracker": {
+   "title": "Vendor renewal tracker",
+   "dept": "it",
+   "plugin": "business-it",
+   "brief": "see the notice deadline before it passes",
+   "good": "small firms where subscriptions renew unnoticed",
+   "try": "Try the vendor renewal tracker using only what I paste below. Show me the notice deadlines, what needs a decision first, and one draft decision note. Save nothing and send nothing.\n[paste vendor, renewal date, notice period, cost, owner and usage, or say \"use a sample\"]",
+   "more": "Track contract and subscription renewals and prepare a review before each deadline. Use when renewals auto-renew unnoticed. Not for negotiating or cancelling a contract.",
+   "zip": "/packs/skills/vendor-renewal-tracker.zip",
+   "text": "/packs/try/vendor-renewal-tracker.txt",
+   "phase": 1,
+   "needsFilter": false,
+   "github": "https://github.com/Chow908/Business-Kits/tree/main/plugins/business-it/skills/vendor-renewal-tracker",
+   "draftText": "/packs/draft/vendor-renewal-tracker.txt",
+   "draftZip": "/packs/draft/vendor-renewal-tracker.zip"
+  }
+ },
+ "scenarios": [
+  {
+   "id": "email",
+   "label": "Your email assistant",
+   "line": "Drafting, follow-ups and keeping on top of your inbox.",
+   "groups": [
+    {
+     "label": "Drafting",
+     "skills": [
+      "email-writer",
+      "lead-followup-drafter",
+      "collections-reminder-drafter",
+      "newsletter-drafter",
+      "copy-editing"
+     ]
+    },
+    {
+     "label": "Keeping on top",
+     "skills": [
+      "follow-ups",
+      "morning-brief",
+      "task-and-project-tracker",
+      "support-ticket-router"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "day",
+   "label": "Ready for the day",
+   "line": "Start with what needs you most, then get ready for each meeting.",
+   "groups": [
+    {
+     "label": "First thing",
+     "skills": [
+      "morning-brief",
+      "task-and-project-tracker",
+      "follow-ups"
+     ]
+    },
+    {
+     "label": "Before a meeting or call",
+     "skills": [
+      "call-prep",
+      "one-on-one-prep",
+      "account-research",
+      "decision-brief"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "after",
+   "label": "After a meeting or call",
+   "line": "Turn what was said into notes, decisions and next steps.",
+   "groups": [
+    {
+     "label": "Capture",
+     "skills": [
+      "meeting-notes",
+      "call-summary",
+      "decision-log"
+     ]
+    },
+    {
+     "label": "Follow through",
+     "skills": [
+      "follow-ups",
+      "escalation-summary",
+      "task-and-project-tracker"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reports",
+   "label": "Updates and reports",
+   "line": "Status, numbers and themes without the copy-and-paste.",
+   "groups": [
+    {
+     "label": "Status and results",
+     "skills": [
+      "status-update",
+      "budget-variance-summary",
+      "campaign-report-builder",
+      "month-end-close"
+     ]
+    },
+    {
+     "label": "Pipeline and feedback",
+     "skills": [
+      "pipeline-hygiene-review",
+      "sales-forecast",
+      "feedback-themer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "docs",
+   "label": "Writing and documents",
+   "line": "Drafts, summaries and polished copy.",
+   "groups": [
+    {
+     "label": "Write",
+     "skills": [
+      "doc-and-proposal-writer",
+      "business-case-builder",
+      "policy-writer",
+      "sop-from-notes",
+      "quote-proposal-drafter"
+     ]
+    },
+    {
+     "label": "Read and refine",
+     "skills": [
+      "doc-summarizer",
+      "research-brief",
+      "copy-editing",
+      "content-repurposer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "money",
+   "label": "Money and approvals",
+   "line": "Invoices, reminders, renewals and the month-end.",
+   "groups": [
+    {
+     "label": "Paying and collecting",
+     "skills": [
+      "invoice-receipt-intake",
+      "collections-reminder-drafter",
+      "quote-proposal-drafter"
+     ]
+    },
+    {
+     "label": "Budgets and renewals",
+     "skills": [
+      "budget-variance-summary",
+      "month-end-close",
+      "vendor-renewal-tracker",
+      "license-asset-reconciler"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "label": "Hiring and people",
+   "line": "From job ad to first week to handover.",
+   "groups": [
+    {
+     "label": "Hiring",
+     "skills": [
+      "job-description-writer",
+      "interview-question-writer",
+      "new-hire-ramp"
+     ]
+    },
+    {
+     "label": "Day to day",
+     "skills": [
+      "one-on-one-prep",
+      "hr-letter-drafter",
+      "policy-attestation-tracker"
+     ]
+    },
+    {
+     "label": "Joiners and leavers",
+     "skills": [
+      "access-request-handler",
+      "offboarding-handover"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "risk",
+   "label": "Contracts and compliance",
+   "line": "Check, track and evidence, with a person deciding.",
+   "groups": [
+    {
+     "label": "Contracts",
+     "skills": [
+      "contract-review-checklist",
+      "triage-nda",
+      "contract-key-terms-register"
+     ]
+    },
+    {
+     "label": "Compliance and change",
+     "skills": [
+      "compliance-evidence-collector",
+      "policy-attestation-tracker",
+      "project-risk-register-updater",
+      "change-request"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "customers",
+   "label": "Customers and sales",
+   "line": "Prepare, follow up and keep the pipeline honest.",
+   "groups": [
+    {
+     "label": "Before and after a call",
+     "skills": [
+      "account-research",
+      "call-prep",
+      "call-summary",
+      "objection-handler"
+     ]
+    },
+    {
+     "label": "Quotes and pipeline",
+     "skills": [
+      "lead-followup-drafter",
+      "quote-proposal-drafter",
+      "pipeline-hygiene-review",
+      "sales-forecast"
+     ]
+    },
+    {
+     "label": "Support",
+     "skills": [
+      "support-ticket-router",
+      "escalation-summary",
+      "knowledge-gap-finder"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "knowhow",
+   "label": "Know-how and processes",
+   "line": "Write it down once, then let every skill use it.",
+   "groups": [
+    {
+     "label": "Capture",
+     "skills": [
+      "sop-intake",
+      "sop-from-notes",
+      "shared-context"
+     ]
+    },
+    {
+     "label": "Use and improve",
+     "skills": [
+      "ask-the-company",
+      "knowledge-gap-finder",
+      "change-request"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "setup",
+   "label": "Set up and settings",
+   "line": "Find the right skills, set preferences, send feedback.",
+   "groups": [
+    {
+     "label": "Setup",
+     "skills": [
+      "skill-finder",
+      "my-ai-settings",
+      "shared-context"
+     ]
+    },
+    {
+     "label": "Improve",
+     "skills": [
+      "skill-feedback",
+      "sop-intake"
+     ]
+    }
+   ]
+  }
+ ],
+ "everything": {
+  "repo": "https://github.com/Chow908/Business-Kits",
+  "slug": "Chow908/Business-Kits",
+  "plugins": [
+   "business-core",
+   "business-leaders",
+   "business-operations",
+   "business-sales",
+   "business-marketing",
+   "business-support",
+   "business-finance",
+   "business-hr",
+   "business-it",
+   "business-legal",
+   "business-product"
+  ]
+ },
+ "draft": {
+  "branch": "https://github.com/Chow908/Business-Kits/tree/skills-redesign-draft",
+  "rules": "/packs/draft/shared-rules.txt",
+  "rulesZip": "/packs/draft/shared-rules.zip"
+ }
+}

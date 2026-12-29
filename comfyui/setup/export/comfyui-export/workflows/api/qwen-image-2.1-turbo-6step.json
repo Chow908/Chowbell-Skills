@@ -1,0 +1,114 @@
+{
+ "1": {
+  "class_type": "UNETLoader",
+  "inputs": {
+   "unet_name": "qwen/qwen_image_2.1_int8_convrot.safetensors",
+   "weight_dtype": "default"
+  }
+ },
+ "2": {
+  "class_type": "CLIPLoader",
+  "inputs": {
+   "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+   "type": "qwen_image",
+   "device": "default"
+  }
+ },
+ "3": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+  }
+ },
+ "4": {
+  "class_type": "LoraLoaderModelOnly",
+  "inputs": {
+   "model": [
+    "1",
+    0
+   ],
+   "lora_name": "qwen2.1/Qwen-Image-2.1-viggle-turbo-v0.2.1-6step-lora-r128.safetensors",
+   "strength_model": 1.0
+  }
+ },
+ "17": {
+  "class_type": "ModelAttentionBackend",
+  "inputs": {
+   "model": [
+    "4",
+    0
+   ],
+   "attention": "pytorch attention"
+  }
+ },
+ "7": {
+  "class_type": "TextEncodeQwenImage21",
+  "inputs": {
+   "clip": [
+    "2",
+    0
+   ],
+   "prompt": "Full-body character reference, front view, standing: a scrawny fast-talking hustler in a shiny track jacket, gold chain and dirty sneakers, crooked grin, realistic face. Plain mid-grey studio background, even soft light, whole body in frame from head to shoes, photorealistic, game character turnaround sheet.",
+   "negative_prompt": "text, letters, words, logo, watermark, signature, blurry, low quality, deformed hands",
+   "resolution": 1024
+  }
+ },
+ "8": {
+  "class_type": "EmptyLatentImage",
+  "inputs": {
+   "width": 832,
+   "height": 1248,
+   "batch_size": 1
+  }
+ },
+ "9": {
+  "class_type": "KSampler",
+  "inputs": {
+   "model": [
+    "17",
+    0
+   ],
+   "positive": [
+    "7",
+    0
+   ],
+   "negative": [
+    "7",
+    1
+   ],
+   "latent_image": [
+    "8",
+    0
+   ],
+   "seed": 10230485,
+   "steps": 6,
+   "cfg": 1.0,
+   "sampler_name": "euler",
+   "scheduler": "simple",
+   "denoise": 1.0
+  }
+ },
+ "10": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "9",
+    0
+   ],
+   "vae": [
+    "3",
+    0
+   ]
+  }
+ },
+ "11": {
+  "class_type": "SaveImage",
+  "inputs": {
+   "images": [
+    "10",
+    0
+   ],
+   "filename_prefix": "pitboss_c-pest"
+  }
+ }
+}

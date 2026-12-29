@@ -1,0 +1,540 @@
+{
+ "_note": "Generated for toolkit v1.0.5. core = loaded by default (start.md); extended = catalog.md, fetched on demand; alias = retired name that points to its replacement.",
+ "writers": [
+  "email-writer",
+  "doc-and-proposal-writer",
+  "humanizer",
+  "copy-editing",
+  "copywriting",
+  "presentation-outline",
+  "lead-followup-drafter",
+  "support-reply-drafter",
+  "newsletter-drafter",
+  "hr-letter-drafter",
+  "content-repurposer",
+  "public-relations"
+ ],
+ "skills": {
+  "toolkit-router": {
+   "tier": "core",
+   "line": "Picks the one skill that fits a request, asks before loading it, and fetches the extended catalog only when nothing in the core fits."
+  },
+  "shared-context": {
+   "tier": "core",
+   "line": "Finds the right company or department file, checks it is current and cites it; drafts a note for the file's owner and never saves to the shared folders."
+  },
+  "skill-improver": {
+   "tier": "core",
+   "line": "After a run, turns your edits into a skill-change proposal so skills get stricter and more like you. Never edits skill files."
+  },
+  "writing-style": {
+   "tier": "core",
+   "line": "Learns how you write from a few samples you choose, with your OK, and keeps a short style profile every writing skill reads."
+  },
+  "email-to-briefing": {
+   "tier": "core",
+   "line": "Daily briefing from the last day of mail: what needs you, decisions, asks and dates. Read-only. One of the two v1 skills."
+  },
+  "meeting-notes-to-actions": {
+   "tier": "core",
+   "line": "Meeting notes to a recap, decisions and action items with owners and dates. One of the two v1 skills."
+  },
+  "chief-of-staff": {
+   "tier": "core",
+   "line": "Daily priorities, weekly plan, open loops and draft nudges, and hands each job to the right skill."
+  },
+  "email-writer": {
+   "tier": "core",
+   "line": "Replies, follow-ups, declines and asks in your voice, from your style profile. Drafts only; never sends."
+  },
+  "follow-up-tracker": {
+   "tier": "core",
+   "line": "Keeps the list of promises and waiting items, and drafts the follow-ups when they come due."
+  },
+  "doc-and-proposal-writer": {
+   "tier": "core",
+   "line": "Memos, letters, reports and proposals from your notes and named sources, in the company template."
+  },
+  "humanizer": {
+   "tier": "core",
+   "line": "Removes AI tells from a draft so it reads like you, without changing what it says."
+  },
+  "doc-summarizer": {
+   "tier": "core",
+   "line": "A long document or email thread to key points, asks and dates, and when to open the original."
+  },
+  "task-and-project-tracker": {
+   "tier": "core",
+   "line": "Open tasks, owners, dates and blockers from your notes and inbox, with a draft status update."
+  },
+  "research-brief": {
+   "tier": "core",
+   "line": "A sourced research brief or competitor comparison; every claim names its source."
+  },
+  "verification-before-completion": {
+   "tier": "core",
+   "line": "Before calling work done, checks it against the ask, the sources and the numbers, and shows the evidence."
+  },
+  "permissions-check": {
+   "tier": "extended",
+   "area": "Start and setup"
+  },
+  "inbox-filer": {
+   "tier": "alias",
+   "to": "shared-context",
+   "why": "the shared folders are no longer written to; shared-context drafts a note for the owner"
+  },
+  "sop-intake": {
+   "tier": "extended",
+   "area": "Start and setup"
+  },
+  "agent-memory": {
+   "tier": "alias",
+   "to": "shared-context",
+   "why": "the four-layer memory was replaced by the Company and Department folders"
+  },
+  "audit-intake": {
+   "tier": "extended",
+   "area": "Start and setup"
+  },
+  "meeting-scheduler": {
+   "tier": "extended",
+   "area": "Inbox and calendar"
+  },
+  "calendar-and-travel-coordinator": {
+   "tier": "extended",
+   "area": "Inbox and calendar"
+  },
+  "decision-log": {
+   "tier": "extended",
+   "area": "Meetings"
+  },
+  "meeting-continuity": {
+   "tier": "extended",
+   "area": "Meetings"
+  },
+  "meeting-analyzer": {
+   "tier": "alias",
+   "to": "meeting-notes-to-actions",
+   "why": "meeting notes turn into actions; this kit does not score how people speak"
+  },
+  "retro": {
+   "tier": "extended",
+   "area": "Meetings"
+  },
+  "copy-editing": {
+   "tier": "extended",
+   "area": "Writing and design"
+  },
+  "presentation-outline": {
+   "tier": "extended",
+   "area": "Writing and design"
+  },
+  "internal-comms": {
+   "tier": "alias",
+   "to": "newsletter-drafter",
+   "why": "internal updates are drafted with newsletter-drafter"
+  },
+  "impeccable": {
+   "tier": "extended",
+   "area": "Writing and design"
+  },
+  "newsletter-drafter": {
+   "tier": "extended",
+   "area": "Writing and design"
+  },
+  "docx": {
+   "tier": "alias",
+   "to": "doc-and-proposal-writer",
+   "why": "word-processor files are made in your own tools; this kit drafts the text"
+  },
+  "xlsx": {
+   "tier": "alias",
+   "to": "budget-variance-summary",
+   "why": "spreadsheet analysis is covered by the finance skills; this kit works on exports you paste"
+  },
+  "pptx": {
+   "tier": "alias",
+   "to": "presentation-outline",
+   "why": "this kit drafts the outline; slides are made in your own tool"
+  },
+  "pdf": {
+   "tier": "alias",
+   "to": "doc-summarizer",
+   "why": "reading a PDF is a summary job; this kit works on text you paste or attach"
+  },
+  "spreadsheet-analysis": {
+   "tier": "extended",
+   "area": "Docs and data"
+  },
+  "knowledge-gap-finder": {
+   "tier": "extended",
+   "area": "Docs and data"
+  },
+  "brainstorming": {
+   "tier": "extended",
+   "area": "Thinking and planning"
+  },
+  "pre-mortem": {
+   "tier": "extended",
+   "area": "Thinking and planning"
+  },
+  "prioritization-frameworks": {
+   "tier": "extended",
+   "area": "Thinking and planning"
+  },
+  "swot-analysis": {
+   "tier": "extended",
+   "area": "Thinking and planning"
+  },
+  "lead-followup-drafter": {
+   "tier": "extended",
+   "area": "Sales and customers"
+  },
+  "call-prep": {
+   "tier": "extended",
+   "area": "Sales and customers"
+  },
+  "quote-proposal-drafter": {
+   "tier": "extended",
+   "area": "Sales and customers"
+  },
+  "pipeline-hygiene-review": {
+   "tier": "extended",
+   "area": "Sales and customers"
+  },
+  "rfp-responder": {
+   "tier": "alias",
+   "to": "doc-and-proposal-writer",
+   "why": "proposal drafting is covered by doc-and-proposal-writer"
+  },
+  "support-reply-drafter": {
+   "tier": "extended",
+   "area": "Sales and customers"
+  },
+  "support-ticket-router": {
+   "tier": "extended",
+   "area": "Sales and customers"
+  },
+  "helpdesk-howto-deflector": {
+   "tier": "extended",
+   "area": "Sales and customers"
+  },
+  "product-marketing": {
+   "tier": "extended",
+   "area": "Marketing"
+  },
+  "copywriting": {
+   "tier": "extended",
+   "area": "Marketing"
+  },
+  "content-repurposer": {
+   "tier": "extended",
+   "area": "Marketing"
+  },
+  "launch": {
+   "tier": "extended",
+   "area": "Marketing"
+  },
+  "customer-research": {
+   "tier": "extended",
+   "area": "Marketing"
+  },
+  "public-relations": {
+   "tier": "extended",
+   "area": "Marketing"
+  },
+  "campaign-report-builder": {
+   "tier": "extended",
+   "area": "Marketing"
+  },
+  "feedback-themer": {
+   "tier": "extended",
+   "area": "Marketing"
+  },
+  "job-description-writer": {
+   "tier": "extended",
+   "area": "People and HR"
+  },
+  "interview-question-writer": {
+   "tier": "extended",
+   "area": "People and HR"
+  },
+  "hr-letter-drafter": {
+   "tier": "extended",
+   "area": "People and HR"
+  },
+  "performance-review-drafter": {
+   "tier": "extended",
+   "area": "People and HR"
+  },
+  "candidate-screen-summarizer": {
+   "tier": "extended",
+   "area": "People and HR"
+  },
+  "new-hire-ramp": {
+   "tier": "extended",
+   "area": "People and HR"
+  },
+  "offboarding-handover": {
+   "tier": "extended",
+   "area": "People and HR"
+  },
+  "invoice-receipt-intake": {
+   "tier": "extended",
+   "area": "Finance"
+  },
+  "month-end-close": {
+   "tier": "extended",
+   "area": "Finance"
+  },
+  "budget-variance-summary": {
+   "tier": "extended",
+   "area": "Finance"
+  },
+  "collections-reminder-drafter": {
+   "tier": "extended",
+   "area": "Finance"
+  },
+  "quickbooks-read-first": {
+   "tier": "extended",
+   "area": "Finance"
+  },
+  "business-case-builder": {
+   "tier": "extended",
+   "area": "Finance"
+  },
+  "sop-from-notes": {
+   "tier": "extended",
+   "area": "Ops, policy and legal"
+  },
+  "weekly-status-rollup": {
+   "tier": "extended",
+   "area": "Ops, policy and legal"
+  },
+  "policy-writer": {
+   "tier": "extended",
+   "area": "Ops, policy and legal"
+  },
+  "policy-question-answerer": {
+   "tier": "extended",
+   "area": "Ops, policy and legal"
+  },
+  "policy-attestation-tracker": {
+   "tier": "extended",
+   "area": "Ops, policy and legal"
+  },
+  "compliance-evidence-collector": {
+   "tier": "extended",
+   "area": "Ops, policy and legal"
+  },
+  "contract-review-checklist": {
+   "tier": "extended",
+   "area": "Ops, policy and legal"
+  },
+  "triage-nda": {
+   "tier": "extended",
+   "area": "Ops, policy and legal"
+  },
+  "project-risk-register-updater": {
+   "tier": "extended",
+   "area": "Ops, policy and legal"
+  },
+  "vendor-renewal-tracker": {
+   "tier": "extended",
+   "area": "Ops, policy and legal"
+  },
+  "access-request-handler": {
+   "tier": "extended",
+   "area": "IT"
+  },
+  "license-asset-reconciler": {
+   "tier": "extended",
+   "area": "IT"
+  },
+  "inbox-triage-to-tasks": {
+   "tier": "alias",
+   "to": "email-to-briefing",
+   "why": "inbox sorting into tasks is part of the daily briefing"
+  },
+  "email-summary": {
+   "tier": "alias",
+   "to": "doc-summarizer",
+   "why": "a thread summary is the same job as a document summary"
+  },
+  "reconciliation-matcher": {
+   "tier": "alias",
+   "to": "month-end-close",
+   "why": "reconciliation is a step of the month-end close"
+  },
+  "leadership-brief-builder": {
+   "tier": "alias",
+   "to": "weekly-status-rollup",
+   "why": "a leadership brief is the weekly status for leaders"
+  },
+  "report-writer": {
+   "tier": "alias",
+   "to": "doc-and-proposal-writer",
+   "why": "a report is a document from named sources"
+  },
+  "press-release-drafter": {
+   "tier": "alias",
+   "to": "public-relations",
+   "why": "press releases are one of the PR formats"
+  },
+  "social-post-drafter": {
+   "tier": "alias",
+   "to": "content-repurposer",
+   "why": "social posts are channel drafts from one approved source"
+  },
+  "brand-voice-checker": {
+   "tier": "alias",
+   "to": "copy-editing",
+   "why": "a voice check is an editing sweep against the voice rules"
+  },
+  "employee-onboarding-checklist": {
+   "tier": "alias",
+   "to": "new-hire-ramp",
+   "why": "the checklist is the first part of the new hire's ramp"
+  },
+  "proof-and-tone-editor": {
+   "tier": "alias",
+   "to": "humanizer",
+   "why": "tone goes to humanizer; proofreading and draft translation go to copy-editing"
+  },
+  "design-md": {
+   "tier": "extended",
+   "area": "Writing and design"
+  },
+  "content-strategy": {
+   "tier": "extended",
+   "area": "Marketing"
+  },
+  "seo-audit": {
+   "tier": "extended",
+   "area": "Marketing"
+  },
+  "cro": {
+   "tier": "extended",
+   "area": "Marketing"
+  },
+  "marketing-plan": {
+   "tier": "extended",
+   "area": "Marketing"
+  },
+  "emails": {
+   "tier": "extended",
+   "area": "Marketing"
+  },
+  "competitor-profiling": {
+   "tier": "extended",
+   "area": "Marketing"
+  },
+  "marketing-psychology": {
+   "tier": "extended",
+   "area": "Marketing"
+  },
+  "lead-magnets": {
+   "tier": "extended",
+   "area": "Marketing"
+  },
+  "offers": {
+   "tier": "extended",
+   "area": "Marketing"
+  },
+  "cold-email": {
+   "tier": "alias",
+   "to": "email-writer",
+   "why": "one email-drafting skill is enough; it never sends"
+  },
+  "prospecting": {
+   "tier": "extended",
+   "area": "Sales and customers"
+  },
+  "sales-enablement": {
+   "tier": "extended",
+   "area": "Sales and customers"
+  },
+  "pricing": {
+   "tier": "extended",
+   "area": "Sales and customers"
+  },
+  "revops": {
+   "tier": "extended",
+   "area": "Sales and customers"
+  },
+  "onboarding": {
+   "tier": "extended",
+   "area": "Sales and customers"
+  },
+  "churn-prevention": {
+   "tier": "extended",
+   "area": "Sales and customers"
+  },
+  "article-writing": {
+   "tier": "extended",
+   "area": "Writing and design"
+  },
+  "investor-materials": {
+   "tier": "extended",
+   "area": "Finance"
+  },
+  "investor-outreach": {
+   "tier": "alias",
+   "to": "email-writer",
+   "why": "outreach emails are drafted with email-writer; nothing is sent"
+  },
+  "token-budget-advisor": {
+   "tier": "extended",
+   "area": "Start and setup"
+  },
+  "account-research": {
+   "tier": "extended",
+   "area": "Sales and customers"
+  },
+  "call-summary": {
+   "tier": "extended",
+   "area": "Sales and customers"
+  },
+  "objection-handler": {
+   "tier": "extended",
+   "area": "Sales and customers"
+  },
+  "sales-forecast": {
+   "tier": "extended",
+   "area": "Sales and customers"
+  },
+  "daily-briefing": {
+   "tier": "extended",
+   "area": "Meetings"
+  },
+  "decision-brief": {
+   "tier": "extended",
+   "area": "Meetings"
+  },
+  "follow-up": {
+   "tier": "extended",
+   "area": "Meetings"
+  },
+  "meeting-notes": {
+   "tier": "extended",
+   "area": "Meetings"
+  },
+  "one-on-one-prep": {
+   "tier": "extended",
+   "area": "Meetings"
+  },
+  "status-update": {
+   "tier": "extended",
+   "area": "Meetings"
+  },
+  "team-rollup": {
+   "tier": "extended",
+   "area": "Meetings"
+  },
+  "skill-finder": {
+   "tier": "extended",
+   "area": "Start and setup"
+  }
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "1": {
+  "class_type": "CheckpointLoaderSimple",
+  "inputs": {
+   "ckpt_name": "stable-audio-open-1.0.safetensors"
+  }
+ },
+ "2": {
+  "class_type": "CLIPLoader",
+  "inputs": {
+   "clip_name": "t5-base.safetensors",
+   "type": "stable_audio"
+  }
+ },
+ "3": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "clip": [
+    "2",
+    0
+   ],
+   "text": "slow late-night lounge jazz, soft electric piano, upright bass, brushed drums, smoky and relaxed, 84 BPM, instrumental, seamless loop, no vocals, 80s back-room casino at night"
+  }
+ },
+ "4": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "clip": [
+    "2",
+    0
+   ],
+   "text": "vocals, singing, speech, low quality, distorted, noise"
+  }
+ },
+ "5": {
+  "class_type": "ConditioningStableAudio",
+  "inputs": {
+   "positive": [
+    "3",
+    0
+   ],
+   "negative": [
+    "4",
+    0
+   ],
+   "seconds_start": 0.0,
+   "seconds_total": 45.0
+  }
+ },
+ "6": {
+  "class_type": "EmptyLatentAudio",
+  "inputs": {
+   "seconds": 45.0,
+   "batch_size": 1
+  }
+ },
+ "7": {
+  "class_type": "KSampler",
+  "inputs": {
+   "model": [
+    "1",
+    0
+   ],
+   "positive": [
+    "5",
+    0
+   ],
+   "negative": [
+    "5",
+    1
+   ],
+   "latent_image": [
+    "6",
+    0
+   ],
+   "seed": 53000,
+   "steps": 100,
+   "cfg": 7.0,
+   "sampler_name": "dpmpp_3m_sde_gpu",
+   "scheduler": "exponential",
+   "denoise": 1.0
+  }
+ },
+ "8": {
+  "class_type": "VAEDecodeAudio",
+  "inputs": {
+   "samples": [
+    "7",
+    0
+   ],
+   "vae": [
+    "1",
+    2
+   ]
+  }
+ },
+ "9": {
+  "class_type": "SaveAudioMP3",
+  "inputs": {
+   "audio": [
+    "8",
+    0
+   ],
+   "filename_prefix": "pb_music_house-a",
+   "quality": "V0"
+  }
+ }
+}

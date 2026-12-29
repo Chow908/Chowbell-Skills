@@ -1,0 +1,8 @@
+{
+ "briefs": [
+  {"id": "service-bell", "category": "props", "prompt": "a brass service bell on a worn wooden counter, single object centered"},
+  {"id": "rusty-lantern", "category": "props", "prompt": "an old kerosene lantern with a cracked glass chimney, single object centered"},
+  {"id": "lakeside-shed", "category": "locations", "prompt": "a small tin-roof boat shed at the edge of a lake at dusk", "size": [1344, 768]},
+  {"id": "night-guard", "category": "characters", "prompt": "character concept sheet, an older night guard in a long coat, full body, neutral pose, plain backdrop", "size": [896, 1152]}
+ ]
+}

@@ -1,0 +1,14 @@
+# folder | git remote | commit  (reinstall: git clone <remote> <folder> && git -C <folder> checkout <commit>; then pip install -r <folder>/requirements.txt)
+ComfyUI-AppleSilicon-FP8 | https://github.com/pawel-mazurkiewicz/ComfyUI-AppleSilicon-FP8.git | 303b40798f4debf8d832af1ee26c88192b54361d
+ComfyUI-ClipProj | https://github.com/nicolab28/ComfyUI-ClipProj.git | c01ba8fb8f41b4f2094dbd0b185cdc238fb6134c
+ComfyUI-GGUF | https://github.com/city96/ComfyUI-GGUF.git | 6ea2651e7df66d7585f6ffee804b20e92fb38b8a
+ComfyUI-H3-Motion-Context | https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context.git | 518c083d11d80fa5920222ad89889924ee4401c9
+ComfyUI-Hunyuan3d-2-1 | https://github.com/visualbruno/ComfyUI-Hunyuan3d-2-1.git | a0b26fbb94c9a9d32720526c52e64f87e05d2b53
+ComfyUI-MMAudio | https://github.com/kijai/ComfyUI-MMAudio.git | 8eaeb72edc3aaf2059b57f2d96a1f6f689f19ae2
+ComfyUI-Manager | https://github.com/Comfy-Org/ComfyUI-Manager.git | 9002c327b355d323253167975a87b75efab279a1
+ComfyUI-Pixaroma | https://gitlab.com/pixaroma/comfyui-pixaroma.git | 9240d24b60ab234b355cedea11045965b6683843
+ComfyUI-PlagueKind-Nodes | https://github.com/PlagueKind/ComfyUI-PlagueKind-Nodes.git | aaec055cd642b3292df18e69824c012d345ebfe8
+ComfyUI-TrellisMac | https://github.com/dmvvilela/ComfyUI-TrellisMac.git | 3732520273689a8ef7f46ec71a6a4f6d650370d3
+ComfyUI_IPAdapter_plus | https://github.com/cubiq/ComfyUI_IPAdapter_plus.git | a0f451a5113cf9becb0847b92884cb10cbdec0ef
+comfyui-obvpm | https://github.com/obvpm/comfyui-obvpm.git | 704fe3edea3e69f113219319c87bdf4c74abc5cd
+tos_nano_banana | LOCAL (copied to custom_nodes/local) |

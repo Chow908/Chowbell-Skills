@@ -1,0 +1,13 @@
+# About this toolkit, and using it as is
+
+The Chowbell Business Toolkit is a set of plain-text skills, templates, guides and invented sample runs for office work. It is shared as is, without warranty of any kind, and use is at your own risk. It is a starting point, not professional advice: it does not give legal, HR, tax, accounting or compliance advice, and every output is a draft that a person checks and approves. Questions, corrections and security reports: open an issue at https://github.com/Chow908/Business-Kits/issues (do not put sensitive details in it)
+
+- **Examples are invented.** Every person, company, number and time saving in the samples and examples is made up or illustrative. None is a measured result or a client result.
+- **Nothing runs by itself.** The files describe how work can be done. An AI assistant uses them only when its user agrees, and a person approves every send, payment, deletion, schedule or change.
+- **Your data stays yours.** This site stores none of your files, notes or questions.
+- **Check before relying on it.** Features, plans and limits of the AI products mentioned change. Confirm them in the vendor's current documentation.
+- **Versions are fixed.** Each release is published under its own address (for example `/toolkit/v1.0.0/`) with a changelog and SHA-256 checksums, and that address does not change after publication.
+- **License and contact.** Code and templates are under the MIT License; documentation, guides, skills and sample runs are under CC BY 4.0. Copyright 2026 Chowbell Games. Full terms: https://businessops.chowbellgames.com/toolkit/LICENSE (the same file is in each versioned release, for example `/toolkit/v1.0.2/LICENSE`, and in the zips). Questions, corrections and security reports: open an issue at https://github.com/Chow908/Business-Kits/issues (do not put sensitive details in it)
+
+- **Public patterns.** Some skill patterns were reviewed in public collections, including Anthropic's Agent Skills repository (Apache 2.0, https://github.com/anthropics/skills). The skills in this toolkit are original text, not copies of those files.
+- **Community skills.** From v1.0.4 the toolkit also includes 9 skills imported from public collections (anthropics/skills under Apache 2.0, and alirezarezvani/claude-skills under MIT). They keep their own licenses, listed in `THIRD-PARTY-NOTICES.md` and in each skill's `LICENSE.txt` and `PROVENANCE.md`, and are not covered by the toolkit's MIT and CC BY 4.0 terms. Chowbell Business Ops only added a preface, an overlay with the toolkit's rules, a trigger check and the provenance file. Sources reviewed: `guides/community-sources.md`.

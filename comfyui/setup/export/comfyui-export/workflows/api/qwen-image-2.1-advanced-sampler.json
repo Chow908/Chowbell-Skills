@@ -1,0 +1,175 @@
+{
+ "1": {
+  "class_type": "UNETLoader",
+  "inputs": {
+   "unet_name": "qwen/qwen_image_2.1_int8_convrot.safetensors",
+   "weight_dtype": "default"
+  }
+ },
+ "2": {
+  "class_type": "CLIPLoader",
+  "inputs": {
+   "clip_name": "qwen3vl_8b_int8_convrot.safetensors",
+   "type": "qwen_image",
+   "device": "default"
+  }
+ },
+ "3": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "qwen_image_2.1_vae_bf16.safetensors"
+  }
+ },
+ "17": {
+  "class_type": "ModelAttentionBackend",
+  "inputs": {
+   "model": [
+    "1",
+    0
+   ],
+   "attention": "pytorch attention"
+  }
+ },
+ "7": {
+  "class_type": "TextEncodeQwenImage21",
+  "inputs": {
+   "clip": [
+    "2",
+    0
+   ],
+   "prompt": "a Stag Queen cavalry raider, a stagfolk: a tall humanoid with a real red deer head, dark brown fur, amber eyes and great branching antlers, riding a great antlered war stag, lance lowered, crimson and gold barding, side view of the mount, heroic portrait on a smoky battlefield at night, fires in the distance. painterly dark fantasy storybook illustration, rich brushwork, atmospheric depth, blacklight palette: deep indigo shadows with glowing teal, violet and amber light, no text",
+   "negative_prompt": "text, letters, watermark, frame, border, photo, blurry, human face, helmet covering the head",
+   "resolution": 1024
+  }
+ },
+ "18": {
+  "class_type": "LoraLoaderModelOnly",
+  "inputs": {
+   "model": [
+    "17",
+    0
+   ],
+   "lora_name": "qwen2.1/Qwen-Image-2.1-viggle-turbo-v0.2.1-6step-lora-r128.safetensors",
+   "strength_model": 1.0
+  }
+ },
+ "19": {
+  "class_type": "ModelSamplingFlux",
+  "inputs": {
+   "model": [
+    "18",
+    0
+   ],
+   "max_shift": 0.69,
+   "base_shift": 0.5,
+   "width": 768,
+   "height": 960
+  }
+ },
+ "8": {
+  "class_type": "EmptyLatentImage",
+  "inputs": {
+   "width": 768,
+   "height": 960,
+   "batch_size": 1
+  }
+ },
+ "20": {
+  "class_type": "RandomNoise",
+  "inputs": {
+   "noise_seed": 98741
+  }
+ },
+ "21": {
+  "class_type": "KSamplerSelect",
+  "inputs": {
+   "sampler_name": "euler"
+  }
+ },
+ "22": {
+  "class_type": "BasicScheduler",
+  "inputs": {
+   "model": [
+    "19",
+    0
+   ],
+   "scheduler": "simple",
+   "steps": 4,
+   "denoise": 1.0
+  }
+ },
+ "23": {
+  "class_type": "ExtendIntermediateSigmas",
+  "inputs": {
+   "sigmas": [
+    "22",
+    0
+   ],
+   "steps": 3,
+   "start_at_sigma": -1.0,
+   "end_at_sigma": 0.95,
+   "spacing": "linear"
+  }
+ },
+ "24": {
+  "class_type": "BasicGuider",
+  "inputs": {
+   "model": [
+    "19",
+    0
+   ],
+   "conditioning": [
+    "7",
+    0
+   ]
+  }
+ },
+ "25": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "20",
+    0
+   ],
+   "guider": [
+    "24",
+    0
+   ],
+   "sampler": [
+    "21",
+    0
+   ],
+   "sigmas": [
+    "23",
+    0
+   ],
+   "latent_image": [
+    "8",
+    0
+   ]
+  }
+ },
+ "10": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "25",
+    0
+   ],
+   "vae": [
+    "3",
+    0
+   ]
+  }
+ },
+ "11": {
+  "class_type": "SaveImage",
+  "inputs": {
+   "images": [
+    "10",
+    0
+   ],
+   "filename_prefix": "dgworld_card-stag-rider"
+  }
+ }
+}

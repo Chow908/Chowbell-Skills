@@ -1,0 +1,8 @@
+ComfyUI commit: d7ccaa84794dd08136aaa27cb9ca005f64444fa9 (Mon Dec 7 21:26:18 2026 +0000)
+remote: https://github.com/comfyanonymous/ComfyUI.git
+python: Python 3.14.7 at python3.14
+ProductName:		macOS
+ProductVersion:		27.0
+BuildVersion:		26A428
+Apple M6
+25769803776

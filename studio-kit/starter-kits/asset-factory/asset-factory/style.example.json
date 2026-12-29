@@ -1,0 +1,9 @@
+{
+ "style": "painterly digital illustration, visible brushstrokes, moody rim light, muted earth tones with one accent colour, high detail",
+ "negative": "photo, watermark, text, signature, blurry, deformed, extra fingers, low detail",
+ "variation_hint": "alternate design, different silhouette",
+ "size": [1024, 1024],
+ "final_size": [1024, 1024],
+ "draft_steps": 20,
+ "final_steps": 40
+}

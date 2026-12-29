@@ -1,0 +1,144 @@
+# ComfyUI setup from the Chowbell Games studio export (plain text, version 2026-12-15)
+
+Page: https://chowbellgames.com/comfyui-workflows.html#setup
+Export zip (workflows, node list, settings): https://chowbellgames.com/comfyui-setup/comfyui-export-2026-12-15.zip
+This file: https://chowbellgames.com/comfyui-setup/comfyui-setup.txt
+
+How to use this file (for an AI helping a person): ask the person which computer they have (Windows with NVIDIA, Mac, or Linux), how much disk space is free, and whether they already have ComfyUI. Then walk them through the steps below one at a time. Don't download, install or run anything until they say yes to that step. The model files are not hosted on this site; each one has to come from its original source, and several have non-commercial licenses (Qwen Image, Hunyuan3D, Stable Audio, MiniMax, TRELLIS), so tell the person to check each license before commercial use. Don't invent download links: use the search link or ask the person.
+
+This bundle has the studio's ComfyUI workflows, the list of custom nodes with exact versions, settings, and a list of the models they use. It does not contain the models themselves. Get those from their original sources (the Models table on the website links to a search for each file), and check each model's license before you use it commercially. Several (Qwen Image, Hunyuan3D, Stable Audio, MiniMax, TRELLIS) are non-commercial or community licensed.
+
+Exported December 15, 2026 from ComfyUI commit d7ccaa84794dd08136aaa27cb9ca005f64444fa9 (Apple Silicon, macOS, Python 3.14).
+
+## What is in the bundle
+
+```
+workflows/ui/            saved workflows: drag a .json onto the ComfyUI canvas to open it
+workflows/api/           API-format graphs for scripts (POST to /prompt); they do not open as canvases
+workflows/node-examples/ the example workflows that ship with each custom node
+custom_nodes/custom_nodes.txt   each custom node: folder | git remote | exact commit
+custom_nodes/local/      two small local nodes (tos_nano_banana, websocket_image_save.py)
+settings/                comfy.settings.json and the workflow list for the Pixaroma pack
+environment/             ComfyUI commit, Python version and hardware (system.txt) and the pip packages (requirements-freeze.txt)
+models-manifest.txt      every model file, its folder and size
+```
+
+## 1. ComfyUI
+
+```
+git clone https://github.com/comfyanonymous/ComfyUI.git
+cd ComfyUI
+git checkout d7ccaa84794dd08136aaa27cb9ca005f64444fa9    # the exported version, or stay on the latest
+python3 -m venv venv
+venv/bin/pip install -r requirements.txt                  # Windows: venv\Scripts\pip
+```
+
+On Windows with an NVIDIA card, install the CUDA build of PyTorch first (see the ComfyUI README).
+
+## 2. Models
+
+Download each file in `models-manifest.txt` into the folder named in its path, under ComfyUI's `models` folder (for example `diffusion_models/qwen/qwen_image_2.1_int8_convrot.safetensors`). If your models live elsewhere, point ComfyUI at them with `extra_model_paths.yaml` in the ComfyUI folder:
+
+```yaml
+models:
+    base_path: /path/to/your/models/
+    checkpoints: checkpoints/
+    diffusion_models: |
+        diffusion_models/
+        unet/
+    loras: loras/
+    vae: vae/
+    text_encoders: |
+        text_encoders/
+        clip/
+    clip_vision: clip_vision/
+    controlnet: controlnet/
+    ipadapter: ipadapter/
+    embeddings: embeddings/
+    clip_projections: clip_projections/
+    mmaudio: mmaudio/
+```
+
+## 3. Custom nodes
+
+For each line in `custom_nodes/custom_nodes.txt`:
+
+```
+cd ComfyUI/custom_nodes
+git clone <remote> <folder>
+git -C <folder> checkout <commit>
+<ComfyUI venv python> -m pip install -r <folder>/requirements.txt    # where the file exists
+```
+
+Then copy everything in `custom_nodes/local/` into `ComfyUI/custom_nodes/`.
+
+- `ComfyUI-AppleSilicon-FP8` and `ComfyUI-TrellisMac` are for Apple Silicon. On Windows with NVIDIA, skip them and use the standard TRELLIS node.
+- `tos_nano_banana` reads a Gemini key from the `GEMINI_API_KEY` environment variable. No key is included.
+- Faster route: open a workflow, then use ComfyUI-Manager, then Install Missing Custom Nodes.
+
+## 4. Settings and workflows
+
+- Copy `settings/comfy.settings.json` and `settings/pixaroma_workflows_meta.json` to `ComfyUI/user/default/`.
+- Copy `workflows/ui/*` to `ComfyUI/user/default/workflows/`. They appear under Workflows in the menu.
+- API graphs: `POST http://<host>:8188/prompt` with `{"prompt": <file contents>}`, then wait on `/history/<id>`.
+
+## 5. Start and check
+
+```
+python main.py --listen 0.0.0.0 --port 8188
+```
+
+Open `http://<host>:8188`, open `workflows/ui/1. Text to Image`, and check that no red missing-node or missing-model box shows. Compare ComfyUI's model lists with `models-manifest.txt`.
+
+## Hunyuan3D meshes
+
+The ComfyUI node `ComfyUI-Hunyuan3d-2-1` with `diffusion_models/hunyuan3d-dit-v2-1-fp16.ckpt` makes meshes inside ComfyUI. Its example workflows are in `workflows/node-examples/ComfyUI-Hunyuan3d-2-1/`.
+
+## Memory
+
+On a 24 GB machine, run one heavy job at a time. A ComfyUI batch and a large language model together can stall it.
+
+
+## Models (file, folder and size; find each from its original source)
+
+- 1.99 GB  checkpoints/DreamShaper_8.safetensors
+- 1.99 GB  checkpoints/DreamShaper_8_pruned.safetensors
+- 6.46 GB  checkpoints/sd_xl_base_1.0.safetensors
+- 4.52 GB  checkpoints/stable-audio-open-1.0.safetensors
+- 8.59 GB  checkpoints/stable_audio_3_medium.safetensors
+- 8.59 GB  checkpoints/stable_audio_3_medium_base.safetensors
+- 2.11 GB  checkpoints/stable_audio_3_small_sfx.safetensors
+- 0.02 GB  clip_projections/mmh3-4b-ClipProj-v3.1.safetensors
+- 2.35 GB  clip_vision/CLIP-ViT-H-14-laion2B-s32B-b79K.safetensors
+- 0.67 GB  controlnet/control_v11p_sd15_canny_fp16.safetensors
+- 1.35 GB  controlnet/control_v11p_sd15_openpose.pth
+- 8.29 GB  diffusion_models/MiniMax-H3-FL2VA-Pruned-Q3_K_M.gguf
+- 8.29 GB  diffusion_models/MiniMax-H3-Ref2VA-Pruned-Q3_K_M.gguf
+- 6.86 GB  diffusion_models/hunyuan3d-dit-v2-1-fp16.ckpt
+- 4.58 GB  diffusion_models/minimax_music3_dit_fp16.safetensors
+- 6.76 GB  diffusion_models/qwen/qwen_image_2.1_int8_convrot.safetensors
+- 0.04 GB  ipadapter/ip-adapter_sd15.safetensors
+- 1.97 GB  loras/H3-PK-Parasyte-Turbo.safetensors
+- 0.08 GB  loras/minimax_h3_character_swap_v1.1_ref2va_fro.safetensors
+- 2.13 GB  loras/minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors
+- 0.63 GB  loras/qwen2.1/Qwen-Image-2.1-viggle-turbo-v0.2.1-6step-lora-r128.safetensors
+- 0.15 GB  loras/qwen2.1/qwen-image-2.1-consistency.safetensors
+- 0.15 GB  loras/qwen2.1/qwen-image-2.1-outpaint-v2.safetensors
+- 1.84 GB  mmaudio/apple_DFN5B-CLIP-ViT-H-14-384_fp16.safetensors
+- 1.92 GB  mmaudio/mmaudio_large_44k_v2_fp16.safetensors
+- 0.44 GB  mmaudio/mmaudio_synchformer_fp16.safetensors
+- 0.57 GB  mmaudio/mmaudio_vae_44k_fp16.safetensors
+- 1.42 GB  mmaudio/nvidia/bigvgan_v2_44khz_128band_512x/bigvgan_discriminator_optimizer.pt
+- 0.46 GB  mmaudio/nvidia/bigvgan_v2_44khz_128band_512x/bigvgan_generator.pt
+- 8.57 GB  text_encoders/minimax_music3_text_encoder_pruned_int8_convrot.safetensors
+- 4.88 GB  text_encoders/qwen3vl_4b_fp8_scaled.safetensors
+- 8.71 GB  text_encoders/qwen3vl_8b_int8_convrot.safetensors
+- 8.74 GB  text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors
+- 0.83 GB  text_encoders/t5-base.safetensors
+- 1.11 GB  text_encoders/t5gemma_b_b_ul2.safetensors
+- 0.61 GB  vae/Hunyuan3D-vae-v2-1-fp16.ckpt
+- 0.56 GB  vae/minimax_h3_audio_vae_fp32.safetensors
+- 4.85 GB  vae/minimax_h3_video_vae_fp16.safetensors
+- 0.20 GB  vae/minimax_music3_dav.safetensors
+- 0.63 GB  vae/qwen_image_2.1_vae_bf16.safetensors
+- 0.24 GB  vae/qwen_image_vae.safetensors
